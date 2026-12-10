@@ -105,7 +105,7 @@ ocr-doc-reconstructor/
 
 ## Deployment status
 
-Deployed to Streamlit Community Cloud: [live link here — grab it from your Streamlit Cloud dashboard]
+Deployed to Streamlit Community Cloud: (https://ocr-doc-reconstructor.streamlit.app/)
 
 **Known constraint:** PP-StructureV3 loads 11 separate neural network models simultaneously (layout detection, OCR detection/recognition, table classification, table structure recognition ×2, table cell detection ×2, formula recognition, document orientation, text-line orientation). This exceeds Streamlit Community Cloud's free-tier 1GB RAM limit, causing the process to be silently killed by the OS once inference begins (confirmed via log analysis — the process terminates with no Python traceback, the signature of an out-of-memory kill rather than a code exception).
 
